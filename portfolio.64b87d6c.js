@@ -25105,7 +25105,7 @@ $RefreshReg$(_c, "App");
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
 }
-},{"react/jsx-dev-runtime":"dVPUn","./components/Header":"8BCUx","./components/About":"aOGfJ","./components/Projects":"lNfRg","./components/Skills":"6Dlx7","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi","./components/Experience":"dbjEa","./components/Home":"1uVE5"}],"8BCUx":[function(require,module,exports,__globalThis) {
+},{"react/jsx-dev-runtime":"dVPUn","./components/Header":"8BCUx","./components/Home":"1uVE5","./components/About":"aOGfJ","./components/Experience":"dbjEa","./components/Projects":"lNfRg","./components/Skills":"6Dlx7","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"8BCUx":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$bb7d = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
 $parcel$ReactRefreshHelpers$bb7d.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
@@ -27683,7 +27683,337 @@ function $da9882e673ac146b$var$ErrorOverlay() {
     return null;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"aOGfJ":[function(require,module,exports,__globalThis) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"1uVE5":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$a0a8 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$a0a8.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$a0a8.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _react = require("react");
+var _s = $RefreshSig$();
+function Home() {
+    _s();
+    const [displayText, setDisplayText] = (0, _react.useState)('');
+    const fullText = "Hi, Monashree here";
+    const [isTypingComplete, setIsTypingComplete] = (0, _react.useState)(false);
+    (0, _react.useEffect)(()=>{
+        let currentIndex = 0;
+        const typingInterval = setInterval(()=>{
+            if (currentIndex <= fullText.length) {
+                setDisplayText(fullText.slice(0, currentIndex));
+                currentIndex++;
+            } else {
+                setIsTypingComplete(true);
+                clearInterval(typingInterval);
+            }
+        }, 100);
+        return ()=>clearInterval(typingInterval);
+    }, []);
+    // Split text to highlight "Monashree"
+    const renderText = ()=>{
+        const text = displayText;
+        const nameIndex = text.indexOf('Monashree');
+        if (nameIndex === -1 || nameIndex + 9 > text.length) return text;
+        return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _jsxDevRuntime.Fragment), {
+            children: [
+                text.slice(0, nameIndex),
+                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                    className: "highlight",
+                    children: text.slice(nameIndex, nameIndex + 9)
+                }, void 0, false, {
+                    fileName: "src/components/Home.jsx",
+                    lineNumber: 35,
+                    columnNumber: 9
+                }, this),
+                text.slice(nameIndex + 9)
+            ]
+        }, void 0, true);
+    };
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
+        id: "home",
+        className: "hero",
+        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+            className: "container hero-container",
+            children: [
+                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                    className: "hero-content",
+                    children: [
+                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
+                            className: "typing-container",
+                            children: [
+                                renderText(),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                    className: `typing-cursor ${isTypingComplete ? 'blink' : ''}`,
+                                    children: "|"
+                                }, void 0, false, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 47,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "src/components/Home.jsx",
+                            lineNumber: 45,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                            className: "subtitle fade-in delay-2",
+                            children: "Software Developer"
+                        }, void 0, false, {
+                            fileName: "src/components/Home.jsx",
+                            lineNumber: 49,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                            className: "hero-highlights fade-in delay-3",
+                            children: [
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                    className: "highlight-item",
+                                    children: [
+                                        "\u23F1\uFE0F ",
+                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                            className: "tech-highlight",
+                                            children: "2.5 years"
+                                        }, void 0, false, {
+                                            fileName: "src/components/Home.jsx",
+                                            lineNumber: 52,
+                                            columnNumber: 18
+                                        }, this),
+                                        " of professional software development experience"
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 51,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                    className: "highlight-item",
+                                    children: [
+                                        "\uD83D\uDCBB Strong foundation in ",
+                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                            className: "tech-highlight",
+                                            children: "Java, DSA, SQL & System Design"
+                                        }, void 0, false, {
+                                            fileName: "src/components/Home.jsx",
+                                            lineNumber: 55,
+                                            columnNumber: 39
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 54,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                    className: "highlight-item",
+                                    children: "\uD83E\uDD1D Thrive in large codebases, cross-functional teams & high-ownership environments"
+                                }, void 0, false, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 57,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                    className: "highlight-item",
+                                    children: [
+                                        "\uD83D\uDE80 Building expertise in ",
+                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                            className: "tech-highlight",
+                                            children: "Gen AI & Agentic AI"
+                                        }, void 0, false, {
+                                            fileName: "src/components/Home.jsx",
+                                            lineNumber: 61,
+                                            columnNumber: 40
+                                        }, this),
+                                        " \u2014 automating workflows & turning LLM capabilities into production-grade applications"
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 60,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "src/components/Home.jsx",
+                            lineNumber: 50,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                            className: "cta-buttons fade-in delay-4",
+                            children: [
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                    href: "#projects",
+                                    className: "btn btn-primary",
+                                    children: "View My Work"
+                                }, void 0, false, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 65,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
+                                    href: "mailto:kmona200181@gmail.com",
+                                    className: "btn btn-secondary",
+                                    children: "Contact Me"
+                                }, void 0, false, {
+                                    fileName: "src/components/Home.jsx",
+                                    lineNumber: 68,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "src/components/Home.jsx",
+                            lineNumber: 64,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "src/components/Home.jsx",
+                    lineNumber: 44,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                    className: "hero-terminal fade-in delay-2",
+                    children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                        className: "terminal-window",
+                        children: [
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                className: "terminal-header",
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                        className: "terminal-buttons",
+                                        children: [
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                                className: "terminal-button close"
+                                            }, void 0, false, {
+                                                fileName: "src/components/Home.jsx",
+                                                lineNumber: 78,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                                className: "terminal-button minimize"
+                                            }, void 0, false, {
+                                                fileName: "src/components/Home.jsx",
+                                                lineNumber: 79,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                                className: "terminal-button maximize"
+                                            }, void 0, false, {
+                                                fileName: "src/components/Home.jsx",
+                                                lineNumber: 80,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "src/components/Home.jsx",
+                                        lineNumber: 77,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                        className: "terminal-title",
+                                        children: "profile.json"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.jsx",
+                                        lineNumber: 82,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "src/components/Home.jsx",
+                                lineNumber: 76,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                className: "terminal-body",
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                        className: "terminal-command",
+                                        children: "~cat profile.json"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Home.jsx",
+                                        lineNumber: 85,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("pre", {
+                                        className: "terminal-output",
+                                        children: [
+                                            `{
+  "name": "Monashree K",
+  "role": "Software Developer",
+  "education": "BTech IT from AU CEG'23",
+  "location": "India",
+  "skills": ["Java", "Python", "React", "Node.js"],
+  "interests": [
+        "Full Stack Development",
+        "Gen AI and Agentic AI",
+        "Machine Learning",
+        "Problem Solving"
+  ],
+  "experience": 2.5,
+  "available": true,
+  "status": "Building great things\u{2728}"
+  }
+
+  ~`,
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
+                                                className: "terminal-cursor",
+                                                children: "\u2588"
+                                            }, void 0, false, {
+                                                fileName: "src/components/Home.jsx",
+                                                lineNumber: 103,
+                                                columnNumber: 6
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "src/components/Home.jsx",
+                                        lineNumber: 86,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "src/components/Home.jsx",
+                                lineNumber: 84,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "src/components/Home.jsx",
+                        lineNumber: 75,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "src/components/Home.jsx",
+                    lineNumber: 74,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "src/components/Home.jsx",
+            lineNumber: 43,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "src/components/Home.jsx",
+        lineNumber: 42,
+        columnNumber: 5
+    }, this);
+}
+_s(Home, "4vSAoKvpEJZVYgqezgAjjXzXIiI=");
+_c = Home;
+exports.default = Home;
+var _c;
+$RefreshReg$(_c, "Home");
+
+  $parcel$ReactRefreshHelpers$a0a8.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"aOGfJ":[function(require,module,exports,__globalThis) {
 var $parcel$ReactRefreshHelpers$80ee = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
 $parcel$ReactRefreshHelpers$80ee.init();
 var prevRefreshReg = globalThis.$RefreshReg$;
@@ -27841,6 +28171,179 @@ var _c;
 $RefreshReg$(_c, "About");
 
   $parcel$ReactRefreshHelpers$80ee.postlude(module);
+} finally {
+  globalThis.$RefreshReg$ = prevRefreshReg;
+  globalThis.$RefreshSig$ = prevRefreshSig;
+}
+},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"dbjEa":[function(require,module,exports,__globalThis) {
+var $parcel$ReactRefreshHelpers$28a4 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
+$parcel$ReactRefreshHelpers$28a4.init();
+var prevRefreshReg = globalThis.$RefreshReg$;
+var prevRefreshSig = globalThis.$RefreshSig$;
+$parcel$ReactRefreshHelpers$28a4.prelude(module);
+
+try {
+var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
+parcelHelpers.defineInteropFlag(exports);
+var _jsxDevRuntime = require("react/jsx-dev-runtime");
+var _react = require("react");
+var _reactDefault = parcelHelpers.interopDefault(_react);
+var _s = $RefreshSig$();
+function Experience() {
+    _s();
+    const sectionRef = (0, _react.useRef)(null);
+    (0, _react.useEffect)(()=>{
+        const observer = new IntersectionObserver((entries)=>{
+            entries.forEach((entry)=>{
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, {
+            threshold: 0.1
+        });
+        const elements = sectionRef.current?.querySelectorAll('.scroll-animate');
+        elements?.forEach((el)=>observer.observe(el));
+        return ()=>observer.disconnect();
+    }, []);
+    const experiences = [
+        {
+            title: 'Associate Developer',
+            company: 'SAP Labs India',
+            type: 'Full-time',
+            duration: 'Jul 2023 - Present',
+            location: '',
+            responsibilities: [
+                'Contributed to SAP S/4HANA Public Cloud PP development, focusing on Capacity Planning & Scheduling (CPS) topic',
+                'Leveraged SAP Fiori UI5, ABAP, and Core Data Services (CDS) with development tools including Eclipse, Postman, and Git/GitHub for version control',
+                'Implemented ABAP unit test classes and CDS hierarchical test classes to ensure code quality and reliability',
+                'Developed and deployed a full-stack Document Translation PoC application with SAP Fiori UI5 and Node.js, integrating SAP REST APIs and hosting on SAP BTP Cloud Foundry platform'
+            ]
+        },
+        {
+            title: 'Associate Developer Intern',
+            company: 'SAP Ariba',
+            type: 'Internship',
+            duration: 'Jun 2022 - Jul 2022',
+            location: '',
+            responsibilities: [
+                'Developed and deployed a Spring Boot microservice application with RESTful APIs for KMS service tooling on a Kubernetes cluster using Docker containerization'
+            ]
+        }
+    ];
+    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
+        id: "experience",
+        className: "section-gray",
+        ref: sectionRef,
+        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+            className: "container",
+            children: [
+                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h2", {
+                    className: "scroll-animate",
+                    children: "Experience"
+                }, void 0, false, {
+                    fileName: "src/components/Experience.jsx",
+                    lineNumber: 53,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                    className: "experience-timeline",
+                    children: experiences.map((exp, index)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                            className: "experience-item scroll-animate",
+                            children: [
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                    className: "experience-header",
+                                    children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
+                                                className: "experience-title",
+                                                children: exp.title
+                                            }, void 0, false, {
+                                                fileName: "src/components/Experience.jsx",
+                                                lineNumber: 59,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                                className: "experience-company",
+                                                children: [
+                                                    exp.company,
+                                                    " \xb7 ",
+                                                    exp.type
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "src/components/Experience.jsx",
+                                                lineNumber: 60,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                                className: "experience-duration",
+                                                children: exp.duration
+                                            }, void 0, false, {
+                                                fileName: "src/components/Experience.jsx",
+                                                lineNumber: 61,
+                                                columnNumber: 19
+                                            }, this),
+                                            exp.location && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
+                                                className: "experience-location",
+                                                children: exp.location
+                                            }, void 0, false, {
+                                                fileName: "src/components/Experience.jsx",
+                                                lineNumber: 62,
+                                                columnNumber: 36
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "src/components/Experience.jsx",
+                                        lineNumber: 58,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "src/components/Experience.jsx",
+                                    lineNumber: 57,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
+                                    className: "experience-responsibilities",
+                                    children: exp.responsibilities.map((resp, i)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
+                                            children: resp
+                                        }, i, false, {
+                                            fileName: "src/components/Experience.jsx",
+                                            lineNumber: 67,
+                                            columnNumber: 19
+                                        }, this))
+                                }, void 0, false, {
+                                    fileName: "src/components/Experience.jsx",
+                                    lineNumber: 65,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, index, true, {
+                            fileName: "src/components/Experience.jsx",
+                            lineNumber: 56,
+                            columnNumber: 13
+                        }, this))
+                }, void 0, false, {
+                    fileName: "src/components/Experience.jsx",
+                    lineNumber: 54,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "src/components/Experience.jsx",
+            lineNumber: 52,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "src/components/Experience.jsx",
+        lineNumber: 51,
+        columnNumber: 5
+    }, this);
+}
+_s(Experience, "O9MYfDkQexHh+zrn37J6HLSAdf8=");
+_c = Experience;
+exports.default = Experience;
+var _c;
+$RefreshReg$(_c, "Experience");
+
+  $parcel$ReactRefreshHelpers$28a4.postlude(module);
 } finally {
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
@@ -28251,509 +28754,6 @@ var _c;
 $RefreshReg$(_c, "Skills");
 
   $parcel$ReactRefreshHelpers$002d.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"dbjEa":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$28a4 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$28a4.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$28a4.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _react = require("react");
-var _reactDefault = parcelHelpers.interopDefault(_react);
-var _s = $RefreshSig$();
-function Experience() {
-    _s();
-    const sectionRef = (0, _react.useRef)(null);
-    (0, _react.useEffect)(()=>{
-        const observer = new IntersectionObserver((entries)=>{
-            entries.forEach((entry)=>{
-                if (entry.isIntersecting) entry.target.classList.add('visible');
-            });
-        }, {
-            threshold: 0.1
-        });
-        const elements = sectionRef.current?.querySelectorAll('.scroll-animate');
-        elements?.forEach((el)=>observer.observe(el));
-        return ()=>observer.disconnect();
-    }, []);
-    const experiences = [
-        {
-            title: 'Associate Developer',
-            company: 'SAP Labs India',
-            type: 'Full-time',
-            duration: 'Jul 2023 - Present',
-            location: '',
-            responsibilities: [
-                'Contributed to SAP S/4HANA Public Cloud PP development, focusing on Capacity Planning & Scheduling (CPS) topic',
-                'Leveraged SAP Fiori UI5, ABAP, and Core Data Services (CDS) with development tools including Eclipse, Postman, and Git/GitHub for version control',
-                'Implemented ABAP unit test classes and CDS hierarchical test classes to ensure code quality and reliability',
-                'Developed and deployed a full-stack Document Translation PoC application with SAP Fiori UI5 and Node.js, integrating SAP REST APIs and hosting on SAP BTP Cloud Foundry platform'
-            ]
-        },
-        {
-            title: 'Associate Developer Intern',
-            company: 'SAP Ariba',
-            type: 'Internship',
-            duration: 'Jun 2022 - Jul 2022',
-            location: '',
-            responsibilities: [
-                'Developed and deployed a Spring Boot microservice application with RESTful APIs for KMS service tooling on a Kubernetes cluster using Docker containerization'
-            ]
-        }
-    ];
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
-        id: "experience",
-        className: "section-gray",
-        ref: sectionRef,
-        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-            className: "container",
-            children: [
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h2", {
-                    className: "scroll-animate",
-                    children: "Experience"
-                }, void 0, false, {
-                    fileName: "src/components/Experience.jsx",
-                    lineNumber: 53,
-                    columnNumber: 9
-                }, this),
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                    className: "experience-timeline",
-                    children: experiences.map((exp, index)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                            className: "experience-item scroll-animate",
-                            children: [
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                    className: "experience-header",
-                                    children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                        children: [
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h3", {
-                                                className: "experience-title",
-                                                children: exp.title
-                                            }, void 0, false, {
-                                                fileName: "src/components/Experience.jsx",
-                                                lineNumber: 59,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                                className: "experience-company",
-                                                children: [
-                                                    exp.company,
-                                                    " \xb7 ",
-                                                    exp.type
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "src/components/Experience.jsx",
-                                                lineNumber: 60,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                                className: "experience-duration",
-                                                children: exp.duration
-                                            }, void 0, false, {
-                                                fileName: "src/components/Experience.jsx",
-                                                lineNumber: 61,
-                                                columnNumber: 19
-                                            }, this),
-                                            exp.location && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                                className: "experience-location",
-                                                children: exp.location
-                                            }, void 0, false, {
-                                                fileName: "src/components/Experience.jsx",
-                                                lineNumber: 62,
-                                                columnNumber: 36
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "src/components/Experience.jsx",
-                                        lineNumber: 58,
-                                        columnNumber: 17
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "src/components/Experience.jsx",
-                                    lineNumber: 57,
-                                    columnNumber: 15
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
-                                    className: "experience-responsibilities",
-                                    children: exp.responsibilities.map((resp, i)=>/*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("li", {
-                                            children: resp
-                                        }, i, false, {
-                                            fileName: "src/components/Experience.jsx",
-                                            lineNumber: 67,
-                                            columnNumber: 19
-                                        }, this))
-                                }, void 0, false, {
-                                    fileName: "src/components/Experience.jsx",
-                                    lineNumber: 65,
-                                    columnNumber: 15
-                                }, this)
-                            ]
-                        }, index, true, {
-                            fileName: "src/components/Experience.jsx",
-                            lineNumber: 56,
-                            columnNumber: 13
-                        }, this))
-                }, void 0, false, {
-                    fileName: "src/components/Experience.jsx",
-                    lineNumber: 54,
-                    columnNumber: 9
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "src/components/Experience.jsx",
-            lineNumber: 52,
-            columnNumber: 7
-        }, this)
-    }, void 0, false, {
-        fileName: "src/components/Experience.jsx",
-        lineNumber: 51,
-        columnNumber: 5
-    }, this);
-}
-_s(Experience, "O9MYfDkQexHh+zrn37J6HLSAdf8=");
-_c = Experience;
-exports.default = Experience;
-var _c;
-$RefreshReg$(_c, "Experience");
-
-  $parcel$ReactRefreshHelpers$28a4.postlude(module);
-} finally {
-  globalThis.$RefreshReg$ = prevRefreshReg;
-  globalThis.$RefreshSig$ = prevRefreshSig;
-}
-},{"react/jsx-dev-runtime":"dVPUn","react":"jMk1U","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js":"7h6Pi"}],"1uVE5":[function(require,module,exports,__globalThis) {
-var $parcel$ReactRefreshHelpers$a0a8 = require("@parcel/transformer-react-refresh-wrap/lib/helpers/helpers.js");
-$parcel$ReactRefreshHelpers$a0a8.init();
-var prevRefreshReg = globalThis.$RefreshReg$;
-var prevRefreshSig = globalThis.$RefreshSig$;
-$parcel$ReactRefreshHelpers$a0a8.prelude(module);
-
-try {
-var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
-parcelHelpers.defineInteropFlag(exports);
-var _jsxDevRuntime = require("react/jsx-dev-runtime");
-var _react = require("react");
-var _s = $RefreshSig$();
-function Home() {
-    _s();
-    const [displayText, setDisplayText] = (0, _react.useState)('');
-    const fullText = "Hi, Monashree here";
-    const [isTypingComplete, setIsTypingComplete] = (0, _react.useState)(false);
-    (0, _react.useEffect)(()=>{
-        let currentIndex = 0;
-        const typingInterval = setInterval(()=>{
-            if (currentIndex <= fullText.length) {
-                setDisplayText(fullText.slice(0, currentIndex));
-                currentIndex++;
-            } else {
-                setIsTypingComplete(true);
-                clearInterval(typingInterval);
-            }
-        }, 100);
-        return ()=>clearInterval(typingInterval);
-    }, []);
-    // Split text to highlight "Monashree"
-    const renderText = ()=>{
-        const text = displayText;
-        const nameIndex = text.indexOf('Monashree');
-        if (nameIndex === -1 || nameIndex + 9 > text.length) return text;
-        return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)((0, _jsxDevRuntime.Fragment), {
-            children: [
-                text.slice(0, nameIndex),
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                    className: "highlight",
-                    children: text.slice(nameIndex, nameIndex + 9)
-                }, void 0, false, {
-                    fileName: "src/components/Home.jsx",
-                    lineNumber: 35,
-                    columnNumber: 9
-                }, this),
-                text.slice(nameIndex + 9)
-            ]
-        }, void 0, true);
-    };
-    return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("section", {
-        id: "home",
-        className: "hero",
-        children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-            className: "container hero-container",
-            children: [
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                    className: "hero-content",
-                    children: [
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("h1", {
-                            className: "typing-container",
-                            children: [
-                                renderText(),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                    className: `typing-cursor ${isTypingComplete ? 'blink' : ''}`,
-                                    children: "|"
-                                }, void 0, false, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 47,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "src/components/Home.jsx",
-                            lineNumber: 45,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                            className: "subtitle fade-in delay-2",
-                            children: "Software Developer"
-                        }, void 0, false, {
-                            fileName: "src/components/Home.jsx",
-                            lineNumber: 49,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                            className: "hero-highlights fade-in delay-3",
-                            children: [
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                    className: "highlight-item",
-                                    children: [
-                                        "\u23F1\uFE0F ",
-                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                            className: "tech-highlight",
-                                            children: "2.5 years"
-                                        }, void 0, false, {
-                                            fileName: "src/components/Home.jsx",
-                                            lineNumber: 52,
-                                            columnNumber: 18
-                                        }, this),
-                                        " of professional software development experience"
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 51,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                    className: "highlight-item",
-                                    children: [
-                                        "\uD83D\uDCBB Strong foundation in ",
-                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                            className: "tech-highlight",
-                                            children: "Java, DSA, SQL & System Design"
-                                        }, void 0, false, {
-                                            fileName: "src/components/Home.jsx",
-                                            lineNumber: 55,
-                                            columnNumber: 39
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 54,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                    className: "highlight-item",
-                                    children: "\uD83E\uDD1D Thrive in large codebases, cross-functional teams & high-ownership environments"
-                                }, void 0, false, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 57,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
-                                    className: "highlight-item",
-                                    children: [
-                                        "\uD83D\uDE80 Building expertise in ",
-                                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                            className: "tech-highlight",
-                                            children: "Gen AI & Agentic AI"
-                                        }, void 0, false, {
-                                            fileName: "src/components/Home.jsx",
-                                            lineNumber: 61,
-                                            columnNumber: 40
-                                        }, this),
-                                        " \u2014 automating workflows & turning LLM capabilities into production-grade applications"
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 60,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "src/components/Home.jsx",
-                            lineNumber: 50,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                            className: "cta-buttons fade-in delay-4",
-                            children: [
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                    href: "#projects",
-                                    className: "btn btn-primary",
-                                    children: "View My Work"
-                                }, void 0, false, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 65,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
-                                    href: "mailto:kmona200181@gmail.com",
-                                    className: "btn btn-secondary",
-                                    children: "Contact Me"
-                                }, void 0, false, {
-                                    fileName: "src/components/Home.jsx",
-                                    lineNumber: 68,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "src/components/Home.jsx",
-                            lineNumber: 64,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "src/components/Home.jsx",
-                    lineNumber: 44,
-                    columnNumber: 9
-                }, this),
-                /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                    className: "hero-terminal fade-in delay-2",
-                    children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                        className: "terminal-window",
-                        children: [
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                className: "terminal-header",
-                                children: [
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                        className: "terminal-buttons",
-                                        children: [
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                                className: "terminal-button close"
-                                            }, void 0, false, {
-                                                fileName: "src/components/Home.jsx",
-                                                lineNumber: 78,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                                className: "terminal-button minimize"
-                                            }, void 0, false, {
-                                                fileName: "src/components/Home.jsx",
-                                                lineNumber: 79,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                                className: "terminal-button maximize"
-                                            }, void 0, false, {
-                                                fileName: "src/components/Home.jsx",
-                                                lineNumber: 80,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "src/components/Home.jsx",
-                                        lineNumber: 77,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                        className: "terminal-title",
-                                        children: "profile.json"
-                                    }, void 0, false, {
-                                        fileName: "src/components/Home.jsx",
-                                        lineNumber: 82,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "src/components/Home.jsx",
-                                lineNumber: 76,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                className: "terminal-body",
-                                children: [
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-                                        className: "terminal-command",
-                                        children: "~cat profile.json"
-                                    }, void 0, false, {
-                                        fileName: "src/components/Home.jsx",
-                                        lineNumber: 85,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("pre", {
-                                        className: "terminal-output",
-                                        children: [
-                                            `{
-  "name": "Monashree K",
-  "role": "Software Developer",
-  "education": "BTech IT from AU CEG'23",
-  "location": "India",
-  "skills": ["Java", "Python", "React", "Node.js"],
-  "interests": [
-        "Full Stack Development",
-        "Gen AI and Agentic AI",
-        "Machine Learning",
-        "Problem Solving"
-  ],
-  "experience": 2.5,
-  "available": true,
-  "status": "Building great things\u{2728}"
-  }
-
-  ~`,
-                                            /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
-                                                className: "terminal-cursor",
-                                                children: "\u2588"
-                                            }, void 0, false, {
-                                                fileName: "src/components/Home.jsx",
-                                                lineNumber: 103,
-                                                columnNumber: 6
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "src/components/Home.jsx",
-                                        lineNumber: 86,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "src/components/Home.jsx",
-                                lineNumber: 84,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "src/components/Home.jsx",
-                        lineNumber: 75,
-                        columnNumber: 11
-                    }, this)
-                }, void 0, false, {
-                    fileName: "src/components/Home.jsx",
-                    lineNumber: 74,
-                    columnNumber: 9
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "src/components/Home.jsx",
-            lineNumber: 43,
-            columnNumber: 7
-        }, this)
-    }, void 0, false, {
-        fileName: "src/components/Home.jsx",
-        lineNumber: 42,
-        columnNumber: 5
-    }, this);
-}
-_s(Home, "4vSAoKvpEJZVYgqezgAjjXzXIiI=");
-_c = Home;
-exports.default = Home;
-var _c;
-$RefreshReg$(_c, "Home");
-
-  $parcel$ReactRefreshHelpers$a0a8.postlude(module);
 } finally {
   globalThis.$RefreshReg$ = prevRefreshReg;
   globalThis.$RefreshSig$ = prevRefreshSig;
