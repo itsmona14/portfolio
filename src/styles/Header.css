@@ -1,0 +1,125 @@
+/* Header Styles */
+.header {
+  background-color: var(--bg-primary);
+  box-shadow: var(--shadow);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.header .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header .nav-links li a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.header .nav-links li a:hover,
+.header .nav-links li a.active {
+  color: var(--primary-color);
+}
+
+.header .mobile-nav li a.active {
+  color: var(--primary-color);
+}
+
+.header .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-shrink: 0;
+}
+
+.header .social-link {
+  color: var(--text-secondary);
+  transition: color 0.3s, transform 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.header .social-link:hover {
+  color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.header .mobile-menu-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 1.5rem;
+  margin-left: 1rem;
+}
+
+.header .mobile-nav {
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.header .mobile-nav li {
+  margin: 1rem 0;
+}
+
+.header .mobile-nav li a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  display: block;
+  transition: color 0.3s;
+}
+
+.header .mobile-nav li a:hover {
+  color: var(--primary-color);
+}
+
+@media (min-width: 768px) {
+  .header .mobile-menu-btn {
+    display: none;
+  }
+
+  .header .mobile-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .header nav {
+    justify-content: space-between;
+  }
+
+  .header .nav-links {
+    display: none;
+  }
+
+  .header .social-icons {
+    margin-left: auto;
+    margin-right: 0;
+  }
+}

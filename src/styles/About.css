@@ -1,0 +1,48 @@
+/* About Section */
+.about-content {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.about-content-single {
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.about-box {
+  background-color: var(--light-navy);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  border: 1px solid var(--lightest-navy);
+}
+
+.about-box h3 {
+  font-size: 1.25rem;
+  color: var(--lightest-slate);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-box p {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  line-height: 1.7;
+}
+
+.about-box p:last-child {
+  margin-bottom: 0;
+}
+
+.about-box p strong {
+  color: var(--lightest-slate);
+  font-weight: 600;
+}
+
+.about-passion {
+  background-color: var(--navy);
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--green-bright);
+  border-radius: 0.25rem;
+  margin: 1.5rem 0;
+}

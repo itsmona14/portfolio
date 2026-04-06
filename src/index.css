@@ -1,0 +1,11 @@
+/* Import all component styles */
+@import './styles/global.css';
+@import './styles/animations.css';
+@import './styles/Header.css';
+@import './styles/Home.css';
+@import './styles/About.css';
+@import './styles/Experience.css';
+@import './styles/Projects.css';
+@import './styles/Skills.css';
+@import './styles/Contact.css';
+@import './styles/Footer.css';

@@ -1,0 +1,150 @@
+/* Experience Section */
+.experience-timeline {
+  max-width: 56rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+  padding-left: 3rem;
+}
+
+/* Vertical timeline line */
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1rem;
+  bottom: 1rem;
+  width: 2px;
+  background: var(--lightest-navy);
+}
+
+.experience-item {
+  background-color: var(--navy);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  border: 1px solid var(--lightest-navy);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Timeline dot */
+.experience-item::before {
+  content: '';
+  position: absolute;
+  left: -3rem;
+  top: 2rem;
+  width: 16px;
+  height: 16px;
+  background: var(--green-bright);
+  border-radius: 50%;
+  border: 3px solid var(--light-navy);
+  z-index: 2;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 0 4px var(--navy);
+}
+
+/* Connecting line from dot to card */
+.experience-item::after {
+  content: '';
+  position: absolute;
+  left: -2.25rem;
+  top: 2.5rem;
+  width: 2.25rem;
+  height: 2px;
+  background: var(--lightest-navy);
+  transition: all 0.3s ease;
+}
+
+.experience-item:hover {
+  border-color: var(--green-bright);
+  transform: translateX(8px);
+}
+
+.experience-item:hover::before {
+  background: var(--white);
+  box-shadow: 0 0 0 4px var(--green-tint), 0 0 20px var(--green-bright);
+  transform: scale(1.2);
+}
+
+.experience-item:hover::after {
+  background: var(--green-bright);
+  width: 2.5rem;
+}
+
+.experience-header {
+  margin-bottom: 1.5rem;
+}
+
+.experience-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--lightest-slate);
+  margin-bottom: 0.5rem;
+}
+
+.experience-company {
+  font-size: 1.125rem;
+  color: var(--green-bright);
+  margin-bottom: 0.25rem;
+}
+
+.experience-duration {
+  font-size: 0.95rem;
+  color: var(--light-slate);
+  margin-bottom: 0.25rem;
+}
+
+.experience-location {
+  font-size: 0.9rem;
+  color: var(--slate);
+}
+
+.experience-responsibilities {
+  list-style: none;
+  padding-left: 0;
+}
+
+.experience-responsibilities li {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.6;
+}
+
+.experience-responsibilities li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--green-bright);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.experience-responsibilities li:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .experience-timeline {
+    padding-left: 2rem;
+  }
+
+  .experience-item::before {
+    left: -2rem;
+    width: 12px;
+    height: 12px;
+  }
+
+  .experience-item::after {
+    left: -1.5rem;
+    width: 1.5rem;
+  }
+
+  .experience-item:hover::after {
+    width: 1.75rem;
+  }
+}
