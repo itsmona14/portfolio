@@ -1,12 +1,12 @@
 /* Experience Section */
 .experience-timeline {
-  max-width: 56rem;
+  max-width: 50rem;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 3rem;
+  gap: 2.5rem;
   position: relative;
-  padding-left: 3rem;
+  padding-left: 2.5rem;
 }
 
 /* Vertical timeline line */
@@ -23,7 +23,7 @@
 .experience-item {
   background-color: var(--navy);
   border-radius: 0.5rem;
-  padding: 2rem;
+  padding: 1.75rem;
   border: 1px solid var(--lightest-navy);
   transition: all 0.3s ease;
   position: relative;
@@ -33,10 +33,10 @@
 .experience-item::before {
   content: '';
   position: absolute;
-  left: -3rem;
-  top: 2rem;
-  width: 16px;
-  height: 16px;
+  left: -2.5rem;
+  top: 1.75rem;
+  width: 14px;
+  height: 14px;
   background: var(--green-bright);
   border-radius: 50%;
   border: 3px solid var(--light-navy);
@@ -49,9 +49,9 @@
 .experience-item::after {
   content: '';
   position: absolute;
-  left: -2.25rem;
-  top: 2.5rem;
-  width: 2.25rem;
+  left: -1.9rem;
+  top: 2.15rem;
+  width: 1.9rem;
   height: 2px;
   background: var(--lightest-navy);
   transition: all 0.3s ease;
@@ -74,30 +74,30 @@
 }
 
 .experience-header {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.25rem;
 }
 
 .experience-title {
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: bold;
   color: var(--lightest-slate);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
 }
 
 .experience-company {
-  font-size: 1.125rem;
+  font-size: 1rem;
   color: var(--green-bright);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.2rem;
 }
 
 .experience-duration {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: var(--light-slate);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.2rem;
 }
 
 .experience-location {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--slate);
 }
 
@@ -108,10 +108,11 @@
 
 .experience-responsibilities li {
   color: var(--text-secondary);
-  margin-bottom: 0.75rem;
-  padding-left: 1.5rem;
+  margin-bottom: 0.65rem;
+  padding-left: 1.3rem;
   position: relative;
-  line-height: 1.6;
+  line-height: 1.55;
+  font-size: 0.95rem;
 }
 
 .experience-responsibilities li::before {
@@ -119,8 +120,8 @@
   position: absolute;
   left: 0;
   color: var(--green-bright);
-  font-size: 1.2rem;
-  line-height: 1.6;
+  font-size: 1.1rem;
+  line-height: 1.55;
 }
 
 .experience-responsibilities li:last-child {

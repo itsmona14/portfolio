@@ -2,7 +2,7 @@
 .projects-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: 1.75rem;
   justify-content: center;
   align-items: stretch;
 }
@@ -14,12 +14,12 @@
   transition: all 0.3s ease;
   border: 1px solid var(--lightest-navy);
   position: relative;
-  padding: 2rem;
+  padding: 1.75rem;
   display: flex;
   flex-direction: column;
-  flex: 0 1 calc(33.333% - 1.5rem);
-  max-width: 400px;
-  min-width: 300px;
+  flex: 0 1 calc(33.333% - 1.25rem);
+  max-width: 360px;
+  min-width: 280px;
 }
 
 @media (max-width: 1024px) {
@@ -79,17 +79,19 @@
 }
 
 .project-content h3 {
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: bold;
   color: var(--text-primary);
-  margin-bottom: 0.5rem;
-  padding-right: 3rem;
+  margin-bottom: 0.4rem;
+  padding-right: 2.5rem;
 }
 
 .project-content p {
   color: var(--text-secondary);
-  margin-bottom: 1rem;
+  margin-bottom: 0.875rem;
   flex-grow: 1;
+  font-size: 0.9rem;
+  line-height: 1.55;
 }
 
 .project-tags {
@@ -103,9 +105,9 @@
 .tag {
   background-color: var(--green-tint);
   color: var(--green-bright);
-  padding: 0.25rem 0.75rem;
+  padding: 0.2rem 0.65rem;
   border-radius: 9999px;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   border: 1px solid var(--green-bright);
 }
 

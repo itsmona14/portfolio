@@ -16,7 +16,7 @@
 .hero-container {
   display: flex;
   align-items: center;
-  gap: 3rem;
+  gap: 2rem;
   max-width: 1400px;
   width: 100%;
 }
@@ -24,6 +24,7 @@
 .hero-content {
   flex: 1;
   text-align: left;
+  padding-left: 2rem;
 }
 
 .hero-terminal {
@@ -33,11 +34,11 @@
 }
 
 .hero h1 {
-  font-size: 3rem;
+  font-size: 2rem;
   font-weight: bold;
   color: var(--text-primary);
-  margin-bottom: 1rem;
-  min-height: 4rem;
+  margin-bottom: 0.75rem;
+  min-height: 3rem;
   white-space: nowrap;
 }
 
@@ -70,24 +71,24 @@
 }
 
 .hero .subtitle {
-  font-size: 2.25rem;
+  font-size: 1.4rem;
   color: var(--text-secondary);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
   font-weight: 500;
   font-style: italic;
 }
 
 .hero-highlights {
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.5rem;
 }
 
 .highlight-item {
   color: var(--text-secondary);
-  font-size: 1.05rem;
-  line-height: 1.6;
+  font-size: 0.875rem;
+  line-height: 1.5;
   margin: 0;
   display: block;
 }
@@ -107,7 +108,7 @@
 
 .hero .cta-buttons {
   display: flex;
-  gap: 1rem;
+  gap: 0.875rem;
   justify-content: flex-start;
   flex-wrap: wrap;
 }
@@ -119,13 +120,13 @@
   overflow: hidden;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
   width: 100%;
-  max-width: 600px;
+  max-width: 460px;
   border: 1px solid #333;
 }
 
 .terminal-header {
   background-color: #323232;
-  padding: 0.75rem 1rem;
+  padding: 0.6rem 1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -134,12 +135,12 @@
 
 .terminal-buttons {
   display: flex;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .terminal-button {
-  width: 12px;
-  height: 12px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
   display: inline-block;
 }
@@ -158,7 +159,7 @@
 
 .terminal-title {
   color: #8b8b8b;
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   font-weight: 500;
   position: absolute;
   left: 50%;
@@ -166,18 +167,18 @@
 }
 
 .terminal-body {
-  padding: 1.5rem;
+  padding: 1rem;
   background-color: #1e1e1e;
   font-family: 'Courier New', monospace;
   color: #a9b7c6;
-  font-size: 0.9rem;
-  line-height: 1.6;
-  min-height: 300px;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  min-height: 220px;
 }
 
 .terminal-command {
   color: var(--green-bright);
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.6rem;
   font-weight: 500;
 }
 
@@ -227,13 +228,13 @@
 
 @media (min-width: 768px) {
   .hero h1 {
-    font-size: 4.5rem;
+    font-size: 2.75rem;
   }
 }
 
 @media (max-width: 768px) {
   .hero h1 {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
 
   .hero .subtitle {
@@ -241,7 +242,7 @@
   }
 
   .terminal-body {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     padding: 1rem;
   }
 }

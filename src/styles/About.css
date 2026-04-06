@@ -5,29 +5,29 @@
 }
 
 .about-content-single {
-  max-width: 120rem;
+  max-width: 90rem;
   margin: 0 auto;
 }
 
 .about-box {
   background-color: var(--light-navy);
   border-radius: 0.5rem;
-  padding: 2rem;
+  padding: 1.75rem;
   border: 1px solid var(--lightest-navy);
 }
 
 .about-box h3 {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   color: var(--lightest-slate);
-  margin-top: 1.5rem;
-  margin-bottom: 1rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.875rem;
 }
 
 .about-box p {
-  font-size: 1.125rem;
+  font-size: 1rem;
   color: var(--text-secondary);
-  margin-bottom: 1.25rem;
-  line-height: 1.7;
+  margin-bottom: 1.1rem;
+  line-height: 1.65;
 }
 
 .about-box p:last-child {
@@ -41,8 +41,8 @@
 
 .about-passion {
   background-color: var(--navy);
-  padding: 1rem 1.25rem;
+  padding: 0.875rem 1.1rem;
   border-left: 3px solid var(--green-bright);
   border-radius: 0.25rem;
-  margin: 1.5rem 0;
+  margin: 1.25rem 0;
 }
