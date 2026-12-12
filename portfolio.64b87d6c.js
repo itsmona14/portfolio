@@ -25122,6 +25122,9 @@ var _s = $RefreshSig$();
 function Header() {
     _s();
     const [activeSection, setActiveSection] = (0, _react.useState)('home');
+    const [theme, setTheme] = (0, _react.useState)(()=>{
+        return document.documentElement.getAttribute('data-theme') || 'dark';
+    });
     const navLinks = [
         {
             href: '#home',
@@ -25150,6 +25153,13 @@ function Header() {
         }
     ];
     (0, _react.useEffect)(()=>{
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem('theme', theme);
+    }, [
+        theme
+    ]);
+    const toggleTheme = ()=>setTheme((t)=>t === 'dark' ? 'light' : 'dark');
+    (0, _react.useEffect)(()=>{
         const handleScroll = ()=>{
             const sections = navLinks.map((link)=>document.getElementById(link.id));
             const scrollPosition = window.scrollY + 100;
@@ -25175,7 +25185,7 @@ function Header() {
                     children: "Monashree K"
                 }, void 0, false, {
                     fileName: "src/components/Header.jsx",
-                    lineNumber: 37,
+                    lineNumber: 47,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("ul", {
@@ -25187,22 +25197,154 @@ function Header() {
                                 children: link.label
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 44,
+                                lineNumber: 54,
                                 columnNumber: 15
                             }, this)
                         }, link.href, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 43,
+                            lineNumber: 53,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "src/components/Header.jsx",
-                    lineNumber: 41,
+                    lineNumber: 51,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
                     className: "social-icons",
                     children: [
+                        /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("button", {
+                            className: "theme-toggle",
+                            onClick: toggleTheme,
+                            "aria-label": theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode',
+                            children: theme === 'dark' ? /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("svg", {
+                                xmlns: "http://www.w3.org/2000/svg",
+                                width: "20",
+                                height: "20",
+                                viewBox: "0 0 24 24",
+                                fill: "none",
+                                stroke: "currentColor",
+                                strokeWidth: "2",
+                                strokeLinecap: "round",
+                                strokeLinejoin: "round",
+                                children: [
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("circle", {
+                                        cx: "12",
+                                        cy: "12",
+                                        r: "5"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 72,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "12",
+                                        y1: "1",
+                                        x2: "12",
+                                        y2: "3"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 73,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "12",
+                                        y1: "21",
+                                        x2: "12",
+                                        y2: "23"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 74,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "4.22",
+                                        y1: "4.22",
+                                        x2: "5.64",
+                                        y2: "5.64"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 75,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "18.36",
+                                        y1: "18.36",
+                                        x2: "19.78",
+                                        y2: "19.78"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 76,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "1",
+                                        y1: "12",
+                                        x2: "3",
+                                        y2: "12"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 77,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "21",
+                                        y1: "12",
+                                        x2: "23",
+                                        y2: "12"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 78,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "4.22",
+                                        y1: "19.78",
+                                        x2: "5.64",
+                                        y2: "18.36"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 79,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("line", {
+                                        x1: "18.36",
+                                        y1: "5.64",
+                                        x2: "19.78",
+                                        y2: "4.22"
+                                    }, void 0, false, {
+                                        fileName: "src/components/Header.jsx",
+                                        lineNumber: 80,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "src/components/Header.jsx",
+                                lineNumber: 71,
+                                columnNumber: 15
+                            }, this) : /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("svg", {
+                                xmlns: "http://www.w3.org/2000/svg",
+                                width: "20",
+                                height: "20",
+                                viewBox: "0 0 24 24",
+                                fill: "currentColor",
+                                children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("path", {
+                                    d: "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                                }, void 0, false, {
+                                    fileName: "src/components/Header.jsx",
+                                    lineNumber: 84,
+                                    columnNumber: 17
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "src/components/Header.jsx",
+                                lineNumber: 83,
+                                columnNumber: 15
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "src/components/Header.jsx",
+                            lineNumber: 65,
+                            columnNumber: 11
+                        }, this),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
                             href: "https://github.com/itsmona14",
                             target: "_blank",
@@ -25219,17 +25361,17 @@ function Header() {
                                     d: "M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
                                 }, void 0, false, {
                                     fileName: "src/components/Header.jsx",
-                                    lineNumber: 69,
+                                    lineNumber: 102,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 62,
+                                lineNumber: 95,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 55,
+                            lineNumber: 88,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
@@ -25248,17 +25390,17 @@ function Header() {
                                     d: "M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
                                 }, void 0, false, {
                                     fileName: "src/components/Header.jsx",
-                                    lineNumber: 86,
+                                    lineNumber: 119,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 79,
+                                lineNumber: 112,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 72,
+                            lineNumber: 105,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
@@ -25277,17 +25419,17 @@ function Header() {
                                     d: "M16.102 17.93l-2.697 2.607c-.466.467-1.111.662-1.823.662s-1.357-.195-1.824-.662l-4.332-4.363c-.467-.467-.702-1.15-.702-1.863s.235-1.357.702-1.824l4.319-4.38c.467-.467 1.125-.645 1.837-.645s1.357.195 1.823.662l2.697 2.606c.514.515 1.365.497 1.9-.038.535-.536.553-1.387.039-1.901l-2.609-2.636a5.055 5.055 0 0 0-2.445-1.337l2.467-2.503c.516-.514.498-1.366-.037-1.901-.535-.535-1.387-.552-1.902-.038l-10.1 10.101c-.981.982-1.494 2.337-1.494 3.835 0 1.498.513 2.895 1.494 3.875l4.347 4.361c.981.979 2.337 1.452 3.834 1.452s2.853-.512 3.835-1.494l2.609-2.637c.514-.514.496-1.365-.039-1.9s-1.386-.553-1.899-.039zM20.811 13.01H10.666c-.702 0-1.27.604-1.27 1.346s.568 1.346 1.27 1.346h10.145c.701 0 1.27-.604 1.27-1.346s-.569-1.346-1.27-1.346z"
                                 }, void 0, false, {
                                     fileName: "src/components/Header.jsx",
-                                    lineNumber: 103,
+                                    lineNumber: 136,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 96,
+                                lineNumber: 129,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 89,
+                            lineNumber: 122,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
@@ -25306,17 +25448,17 @@ function Header() {
                                     d: "M0 0v24h24V0H0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.111.111H9.95c-.061 0-.111-.05-.111-.111v-2.87H7.894v2.87c0 .061-.05.111-.111.111H6.078c-.061 0-.111-.05-.111-.111V8.113c0-.061.05-.111.111-.111h1.705c.061 0 .111.05.111.111v2.616H9.84V8.113c0-.061.05-.111.111-.111zm8 0h-4v8h4v-8z"
                                 }, void 0, false, {
                                     fileName: "src/components/Header.jsx",
-                                    lineNumber: 120,
+                                    lineNumber: 153,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 113,
+                                lineNumber: 146,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 106,
+                            lineNumber: 139,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("a", {
@@ -25333,38 +25475,38 @@ function Header() {
                                     d: "M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"
                                 }, void 0, false, {
                                     fileName: "src/components/Header.jsx",
-                                    lineNumber: 135,
+                                    lineNumber: 168,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "src/components/Header.jsx",
-                                lineNumber: 128,
+                                lineNumber: 161,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "src/components/Header.jsx",
-                            lineNumber: 123,
+                            lineNumber: 156,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "src/components/Header.jsx",
-                    lineNumber: 54,
+                    lineNumber: 64,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "src/components/Header.jsx",
-            lineNumber: 36,
+            lineNumber: 46,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "src/components/Header.jsx",
-        lineNumber: 35,
+        lineNumber: 45,
         columnNumber: 5
     }, this);
 }
-_s(Header, "65M0EpCty5hXphTge5SPn9c/pY8=");
+_s(Header, "hM6LWMUxCORoXCsVn6Je4fRoOlY=");
 _c = Header;
 exports.default = Header;
 var _c;
@@ -27778,7 +27920,7 @@ function Home() {
                                         "\u23F1\uFE0F ",
                                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("span", {
                                             className: "tech-highlight",
-                                            children: "2.5 years"
+                                            children: "3+ years"
                                         }, void 0, false, {
                                             fileName: "src/components/Home.jsx",
                                             lineNumber: 52,
@@ -27953,7 +28095,7 @@ function Home() {
         "Machine Learning",
         "Problem Solving"
   ],
-  "experience": 2.5,
+  "experience": "3+",
   "available": true,
   "status": "Building great things\u{2728}"
   }
@@ -28081,7 +28223,7 @@ function About() {
                                         lineNumber: 31,
                                         columnNumber: 73
                                     }, this),
-                                    " with 2.5 years of experience in the S/4HANA Public Cloud Production Planning domain, specializing in Capacity Planning & Scheduling (CPS)."
+                                    " with 3+ years of experience in the S/4HANA Public Cloud Production Planning domain, specializing in Capacity Planning & Scheduling (CPS)."
                                 ]
                             }, void 0, true, {
                                 fileName: "src/components/About.jsx",
@@ -28378,6 +28520,21 @@ function Projects() {
     }, []);
     const projects = [
         {
+            title: 'LLM-based Resume ATS Checker',
+            description: 'An AI-powered resume analyzer that scores compatibility against job descriptions, identifies skill gaps, and suggests improvements. Supports multi-job comparison and real-time streaming feedback. Built with a FastAPI backend and Next.js frontend, using Groq API (Llama/Mixtral/Gemma) for LLM analysis.',
+            image: 'https://via.placeholder.com/400x250',
+            tech: [
+                'Next.js',
+                'React',
+                'FastAPI',
+                'Groq API',
+                'Python',
+                'Tailwind CSS'
+            ],
+            github: 'https://github.com/itsmona14/LLM-based-Resume-ATS-Checker',
+            demo: ''
+        },
+        {
             title: 'AI Text Summarizer Agent',
             description: 'Built an AI-powered text summarization agent using Google\'s Agent Development Kit (ADK) and Gemini API. The agent intelligently extracts key insights from lengthy documents and generates concise summaries. Deployed on Google Cloud Run for scalable, serverless execution.',
             image: 'https://via.placeholder.com/400x250',
@@ -28450,7 +28607,7 @@ function Projects() {
                     children: "My Projects"
                 }, void 0, false, {
                     fileName: "src/components/Projects.jsx",
-                    lineNumber: 70,
+                    lineNumber: 78,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -28474,17 +28631,17 @@ function Projects() {
                                             d: "M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
                                         }, void 0, false, {
                                             fileName: "src/components/Projects.jsx",
-                                            lineNumber: 89,
+                                            lineNumber: 97,
                                             columnNumber: 19
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "src/components/Projects.jsx",
-                                        lineNumber: 82,
+                                        lineNumber: 90,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "src/components/Projects.jsx",
-                                    lineNumber: 75,
+                                    lineNumber: 83,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -28494,14 +28651,14 @@ function Projects() {
                                             children: project.title
                                         }, void 0, false, {
                                             fileName: "src/components/Projects.jsx",
-                                            lineNumber: 94,
+                                            lineNumber: 102,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("p", {
                                             children: project.description
                                         }, void 0, false, {
                                             fileName: "src/components/Projects.jsx",
-                                            lineNumber: 95,
+                                            lineNumber: 103,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -28511,12 +28668,12 @@ function Projects() {
                                                     children: tech
                                                 }, i, false, {
                                                     fileName: "src/components/Projects.jsx",
-                                                    lineNumber: 98,
+                                                    lineNumber: 106,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "src/components/Projects.jsx",
-                                            lineNumber: 96,
+                                            lineNumber: 104,
                                             columnNumber: 15
                                         }, this),
                                         project.demo && /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -28528,40 +28685,40 @@ function Projects() {
                                                 children: "Live Demo \u2192"
                                             }, void 0, false, {
                                                 fileName: "src/components/Projects.jsx",
-                                                lineNumber: 105,
+                                                lineNumber: 113,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "src/components/Projects.jsx",
-                                            lineNumber: 104,
+                                            lineNumber: 112,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "src/components/Projects.jsx",
-                                    lineNumber: 93,
+                                    lineNumber: 101,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, index, true, {
                             fileName: "src/components/Projects.jsx",
-                            lineNumber: 73,
+                            lineNumber: 81,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "src/components/Projects.jsx",
-                    lineNumber: 71,
+                    lineNumber: 79,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "src/components/Projects.jsx",
-            lineNumber: 69,
+            lineNumber: 77,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "src/components/Projects.jsx",
-        lineNumber: 68,
+        lineNumber: 76,
         columnNumber: 5
     }, this);
 }

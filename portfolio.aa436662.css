@@ -29,13 +29,30 @@
   --shadow-lg: 0 20px 40px -20px var(--navy-shadow);
 }
 
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #eef2f7;
+  --bg-accent: #dde6f0;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-light: #64748b;
+  --primary-color: #0d9488;
+  --primary-hover: #0f766e;
+  --green-bright: #0d9488;
+  --green-tint: #0d94881a;
+  --border-color: #cbd5e1;
+  --shadow: 0 10px 30px -15px #00000014;
+  --shadow-lg: 0 20px 40px -20px #0000001f;
+}
+
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   color: var(--text-primary);
-  background-color: var(--navy);
+  background-color: var(--bg-primary);
   font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
   line-height: 1.6;
+  transition: background-color .3s, color .3s;
 }
 
 html {
@@ -76,7 +93,7 @@ html {
 }
 
 .btn-primary:hover {
-  background-color: var(--lightest-navy);
+  background-color: var(--bg-accent);
   color: var(--primary-color);
 }
 
@@ -97,19 +114,19 @@ section {
 
 section h2 {
   text-align: center;
-  color: var(--lightest-slate);
+  color: var(--text-primary);
   margin-bottom: 2rem;
   font-size: 1.75rem;
   font-weight: bold;
 }
 
 .section-white {
-  background-color: var(--navy);
+  background-color: var(--bg-primary);
   padding-top: 2rem;
 }
 
 .section-gray {
-  background-color: var(--light-navy);
+  background-color: var(--bg-secondary);
 }
 
 @keyframes fadeInUp {
@@ -288,8 +305,25 @@ section h2 {
   }
 }
 
+.theme-toggle {
+  color: var(--text-secondary);
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-radius: .375rem;
+  align-items: center;
+  padding: .25rem;
+  transition: color .3s, transform .3s;
+  display: flex;
+}
+
+.theme-toggle:hover {
+  color: var(--primary-color);
+  transform: rotate(20deg);
+}
+
 .hero {
-  background-color: var(--navy);
+  background-color: var(--bg-primary);
   justify-content: center;
   align-items: center;
   min-height: 100vh;
@@ -547,14 +581,14 @@ section h2 {
 }
 
 .about-box {
-  background-color: var(--light-navy);
-  border: 1px solid var(--lightest-navy);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
   border-radius: .5rem;
   padding: 1.75rem;
 }
 
 .about-box h3 {
-  color: var(--lightest-slate);
+  color: var(--text-primary);
   margin-top: 1.25rem;
   margin-bottom: .875rem;
   font-size: 1.1rem;
@@ -572,13 +606,13 @@ section h2 {
 }
 
 .about-box p strong {
-  color: var(--lightest-slate);
+  color: var(--text-primary);
   font-weight: 600;
 }
 
 .about-passion {
-  background-color: var(--navy);
-  border-left: 3px solid var(--green-bright);
+  background-color: var(--bg-accent);
+  border-left: 3px solid var(--primary-color);
   border-radius: .25rem;
   margin: 1.25rem 0;
   padding: .875rem 1.1rem;
@@ -596,7 +630,7 @@ section h2 {
 
 .experience-timeline:before {
   content: "";
-  background: var(--lightest-navy);
+  background: var(--border-color);
   width: 2px;
   position: absolute;
   top: 1rem;
@@ -605,8 +639,8 @@ section h2 {
 }
 
 .experience-item {
-  background-color: var(--navy);
-  border: 1px solid var(--lightest-navy);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
   border-radius: .5rem;
   padding: 1.75rem;
   transition: all .3s;
@@ -615,12 +649,12 @@ section h2 {
 
 .experience-item:before {
   content: "";
-  background: var(--green-bright);
-  border: 3px solid var(--light-navy);
+  background: var(--primary-color);
+  border: 3px solid var(--bg-secondary);
   z-index: 2;
   width: 14px;
   height: 14px;
-  box-shadow: 0 0 0 4px var(--navy);
+  box-shadow: 0 0 0 4px var(--bg-primary);
   border-radius: 50%;
   transition: all .3s;
   position: absolute;
@@ -630,7 +664,7 @@ section h2 {
 
 .experience-item:after {
   content: "";
-  background: var(--lightest-navy);
+  background: var(--border-color);
   width: 1.9rem;
   height: 2px;
   transition: all .3s;
@@ -660,26 +694,26 @@ section h2 {
 }
 
 .experience-title {
-  color: var(--lightest-slate);
+  color: var(--text-primary);
   margin-bottom: .4rem;
   font-size: 1.3rem;
   font-weight: bold;
 }
 
 .experience-company {
-  color: var(--green-bright);
+  color: var(--primary-color);
   margin-bottom: .2rem;
   font-size: 1rem;
 }
 
 .experience-duration {
-  color: var(--light-slate);
+  color: var(--text-light);
   margin-bottom: .2rem;
   font-size: .9rem;
 }
 
 .experience-location {
-  color: var(--slate);
+  color: var(--text-secondary);
   font-size: .85rem;
 }
 
@@ -740,9 +774,9 @@ section h2 {
 }
 
 .project-card {
-  background-color: var(--light-navy);
+  background-color: var(--bg-secondary);
   box-shadow: var(--shadow-lg);
-  border: 1px solid var(--lightest-navy);
+  border: 1px solid var(--border-color);
   border-radius: .5rem;
   flex-direction: column;
   flex: 0 calc(33.333% - 1.25rem);
@@ -782,9 +816,9 @@ section h2 {
 
 .project-github-icon {
   z-index: 10;
-  background-color: var(--navy);
+  background-color: var(--bg-primary);
   color: var(--text-secondary);
-  border: 1px solid var(--lightest-navy);
+  border: 1px solid var(--border-color);
   border-radius: .375rem;
   justify-content: center;
   align-items: center;
@@ -797,9 +831,9 @@ section h2 {
 }
 
 .project-github-icon:hover {
-  color: var(--green-bright);
-  background-color: var(--light-navy);
-  border-color: var(--green-bright);
+  color: var(--primary-color);
+  background-color: var(--bg-secondary);
+  border-color: var(--primary-color);
   transform: scale(1.1);
 }
 
@@ -880,8 +914,8 @@ section h2 {
 }
 
 .skill-category {
-  background-color: var(--light-navy);
-  border: 1px solid var(--lightest-navy);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
   border-radius: .5rem;
   flex-direction: column;
   height: 100%;
@@ -987,13 +1021,15 @@ section h2 {
 
 .form-group input, .form-group textarea {
   border: 1px solid var(--border-color);
+  background-color: var(--bg-accent);
+  width: 100%;
+  color: var(--text-primary);
   border-radius: .5rem;
   outline: none;
-  width: 100%;
   padding: .75rem 1rem;
   font-family: inherit;
   font-size: 1rem;
-  transition: border-color .3s, box-shadow .3s;
+  transition: border-color .3s, box-shadow .3s, background-color .3s;
 }
 
 .form-group input:focus, .form-group textarea:focus {
