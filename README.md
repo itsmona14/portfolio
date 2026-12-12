@@ -7,7 +7,7 @@ A modern, responsive portfolio website built with React showcasing professional 
 - **Responsive Design**: Fully responsive layout that works seamlessly across desktop, tablet, and mobile devices
 - **Interactive UI**: Smooth animations and transitions for enhanced user experience
 - **Mac-Style Terminal**: Interactive terminal window displaying profile information in JSON format with blinking cursor
-- **Project Showcase**: Grid layout featuring 5 key projects with GitHub integration
+- **Project Showcase**: Grid layout featuring 6 key projects with GitHub integration
 - **Timeline Experience**: Visual timeline displaying professional work experience with hover effects
 - **Comprehensive Skills Section**: 8 categories showcasing technical expertise
 - **Social Integration**: Direct links to GitHub, LinkedIn, LeetCode, HackerRank, and email
@@ -24,7 +24,7 @@ A modern, responsive portfolio website built with React showcasing professional 
 
 **Monashree K**
 - **Position**: Associate Developer @ SAP Labs India
-- **Experience**: 2.5 years in Software Development
+- **Experience**: 3+ years in Software Development
 - **Specialization**: SAP S/4HANA, Full-stack Development, Gen AI & Agentic AI
 - **GitHub**: [@itsmona14](https://github.com/itsmona14)
 - **LinkedIn**: [Monashree K](https://www.linkedin.com/in/monashree-k-19a6871b0)
