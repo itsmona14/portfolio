@@ -23,6 +23,14 @@ function Projects() {
 
   const projects = [
     {
+      title: 'LLM-based Resume ATS Checker',
+      description: 'An AI-powered resume analyzer that scores compatibility against job descriptions, identifies skill gaps, and suggests improvements. Supports multi-job comparison and real-time streaming feedback. Built with a FastAPI backend and Next.js frontend, using Groq API (Llama/Mixtral/Gemma) for LLM analysis.',
+      image: 'https://via.placeholder.com/400x250',
+      tech: ['Next.js', 'React', 'FastAPI', 'Groq API', 'Python', 'Tailwind CSS'],
+      github: 'https://github.com/itsmona14/LLM-based-Resume-ATS-Checker',
+      demo: '',
+    },
+    {
       title: 'AI Text Summarizer Agent',
       description: 'Built an AI-powered text summarization agent using Google\'s Agent Development Kit (ADK) and Gemini API. The agent intelligently extracts key insights from lengthy documents and generates concise summaries. Deployed on Google Cloud Run for scalable, serverless execution.',
       image: 'https://via.placeholder.com/400x250',

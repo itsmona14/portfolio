@@ -17,14 +17,14 @@
   top: 1rem;
   bottom: 1rem;
   width: 2px;
-  background: var(--lightest-navy);
+  background: var(--border-color);
 }
 
 .experience-item {
-  background-color: var(--navy);
+  background-color: var(--bg-primary);
   border-radius: 0.5rem;
   padding: 1.75rem;
-  border: 1px solid var(--lightest-navy);
+  border: 1px solid var(--border-color);
   transition: all 0.3s ease;
   position: relative;
 }
@@ -37,12 +37,12 @@
   top: 1.75rem;
   width: 14px;
   height: 14px;
-  background: var(--green-bright);
+  background: var(--primary-color);
   border-radius: 50%;
-  border: 3px solid var(--light-navy);
+  border: 3px solid var(--bg-secondary);
   z-index: 2;
   transition: all 0.3s ease;
-  box-shadow: 0 0 0 4px var(--navy);
+  box-shadow: 0 0 0 4px var(--bg-primary);
 }
 
 /* Connecting line from dot to card */
@@ -53,7 +53,7 @@
   top: 2.15rem;
   width: 1.9rem;
   height: 2px;
-  background: var(--lightest-navy);
+  background: var(--border-color);
   transition: all 0.3s ease;
 }
 
@@ -80,25 +80,25 @@
 .experience-title {
   font-size: 1.3rem;
   font-weight: bold;
-  color: var(--lightest-slate);
+  color: var(--text-primary);
   margin-bottom: 0.4rem;
 }
 
 .experience-company {
   font-size: 1rem;
-  color: var(--green-bright);
+  color: var(--primary-color);
   margin-bottom: 0.2rem;
 }
 
 .experience-duration {
   font-size: 0.9rem;
-  color: var(--light-slate);
+  color: var(--text-light);
   margin-bottom: 0.2rem;
 }
 
 .experience-location {
   font-size: 0.85rem;
-  color: var(--slate);
+  color: var(--text-secondary);
 }
 
 .experience-responsibilities {

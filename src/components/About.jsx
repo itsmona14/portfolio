@@ -28,7 +28,7 @@ function About() {
         <div className="about-content-single scroll-animate scroll-animate-delay">
           <div className="about-box">
             <p>
-              <span className="highlight">Associate Developer</span> at <span className="highlight">SAP Labs India</span> with 2.5 years of experience in the S/4HANA Public Cloud Production Planning domain, specializing in Capacity Planning & Scheduling (CPS).
+              <span className="highlight">Associate Developer</span> at <span className="highlight">SAP Labs India</span> with 3+ years of experience in the S/4HANA Public Cloud Production Planning domain, specializing in Capacity Planning & Scheduling (CPS).
             </p>
             <p>
               My technical stack spans <strong>full-stack development</strong> with SAP Fiori UI5, ABAP, Core Data Services (CDS), React and Node.js. I work with modern cloud platforms, RESTful APIs, and maintain code quality through comprehensive unit testing and version control practices.

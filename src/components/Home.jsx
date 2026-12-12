@@ -49,7 +49,7 @@ function Home() {
           <p className="subtitle fade-in delay-2">Software Developer</p>
           <div className="hero-highlights fade-in delay-3">
             <p className="highlight-item">
-              ⏱️ <span className="tech-highlight">2.5 years</span> of professional software development experience
+              ⏱️ <span className="tech-highlight">3+ years</span> of professional software development experience
             </p>
             <p className="highlight-item">
               💻 Strong foundation in <span className="tech-highlight">Java, DSA, SQL & System Design</span>
@@ -95,7 +95,7 @@ function Home() {
         "Machine Learning",
         "Problem Solving"
   ],
-  "experience": 2.5,
+  "experience": "3+",
   "available": true,
   "status": "Building great things✨"
   }
